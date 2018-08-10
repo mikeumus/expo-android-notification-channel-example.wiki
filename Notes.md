@@ -3,3 +3,5 @@
 * ~~https://github.com/ioddly/react-native-alarms~~
 * https://github.com/bgryszko/react-native-circular-progress
 * https://github.com/MacKentoch/rn-analog-clock
+
+* https://facebook.github.io/react-native/docs/native-modules-android.html
