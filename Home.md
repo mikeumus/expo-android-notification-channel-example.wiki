@@ -9,3 +9,6 @@ React-Native npm calendar + timer packages:
 
 React-Native Native Modules Guide:
 * https://facebook.github.io/react-native/docs/native-modules-android.html
+
+Android Alarms:
+* https://developer.android.com/training/scheduling/alarms
