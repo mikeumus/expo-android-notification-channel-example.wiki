@@ -13,3 +13,6 @@ React-Native Native Modules Guide:
 Android Alarms:
 * https://developer.android.com/training/scheduling/alarms
 * https://github.com/googlesamples/android-RepeatingAlarm/
+* - - -
+* https://developer.android.com/reference/android/os/Handler
+* https://developer.android.com/reference/android/os/Looper
