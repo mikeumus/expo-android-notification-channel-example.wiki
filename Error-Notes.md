@@ -5,4 +5,8 @@
 
 _ _ _ 
 
-https://stackoverflow.com/questions/39323155/react-native-app-keeps-closing-on-android-emulator
+##### `java.lang.ClassCastException: host.exp.exponent.MainApplication cannot be cast to com.facebook.react.ReactApplication`
+1. https://stackoverflow.com/questions/39323155/react-native-app-keeps-closing-on-android-emulator
+2. https://github.com/facebook/react-native/issues/8215
+3. https://github.com/expo/expo/issues/206
+4. https://stackoverflow.com/questions/38815596/unfortunately-app-has-stopped-error-with-building-react-native-project-on-and
