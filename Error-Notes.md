@@ -11,3 +11,4 @@ _ _ _
 3. https://github.com/expo/expo/issues/206
 4. https://stackoverflow.com/questions/38815596/unfortunately-app-has-stopped-error-with-building-react-native-project-on-and
 5. https://developer.android.com/guide/topics/manifest/manifest-intro
+6. **Try SDK 26**: https://forums.expo.io/t/stuck-on-upgrading-sdk-24-for-android/5902/8
