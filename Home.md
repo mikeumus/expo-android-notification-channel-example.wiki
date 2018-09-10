@@ -16,3 +16,7 @@ Android Alarms:
 * - - -
 * https://developer.android.com/reference/android/os/Handler
 * https://developer.android.com/reference/android/os/Looper
+
+Expo SDK
+* https://docs.expo.io/versions/v29.0.0/react-native/timers
+* https://docs.expo.io/versions/latest/sdk/notifications
