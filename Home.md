@@ -20,3 +20,6 @@ Android Alarms:
 Expo SDK
 * https://docs.expo.io/versions/v29.0.0/react-native/timers
 * https://docs.expo.io/versions/latest/sdk/notifications
+
+React-Native Components
+* https://github.com/bartgryszko/react-native-circular-progress
