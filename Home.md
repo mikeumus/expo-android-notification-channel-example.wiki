@@ -19,6 +19,7 @@ Android Alarms:
 ✅Expo SDK
 * https://docs.expo.io/versions/v29.0.0/react-native/timers
 * https://docs.expo.io/versions/latest/sdk/notifications
+  * https://forums.expo.io/t/q-local-push-notification-error-in-ios-11/4349
 
 React-Native Components
 * https://github.com/bartgryszko/react-native-circular-progress
