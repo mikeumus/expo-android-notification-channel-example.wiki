@@ -23,3 +23,6 @@ Android Alarms:
 
 React-Native Components
 * https://github.com/bartgryszko/react-native-circular-progress
+
+Alarms Channel didn't work as expected, switching to Kotlin:
+ - https://resocoder.com/2018/01/26/make-a-timer-app-notifications-ep-4-android-kotlin-tutorial-code/
